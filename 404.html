@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><title>Gochat</title>
+<script>
+// Будь-яке написання адреси (go-chating, GO-CHATING…) відкриває програму Gochat.
+var p = location.pathname, m = p.match(/^\/go-chating(\/.*)?$/i);
+var rest = m && p.indexOf("/Go-chating") !== 0 ? (m[1] || "/") : "/";
+location.replace("/Go-chating" + rest + location.search + location.hash);
+</script></head>
+<body><a href="/Go-chating/">Gochat</a></body></html>
